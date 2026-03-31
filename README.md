@@ -13,6 +13,7 @@
 ## 概述
 
 本仓库通过 npm 发布包（`@anthropic-ai/claude-code`）内附带的 source map（`cli.js.map`）还原的 TypeScript 源码，版本为 `2.1.88`。
+> 野生技术学习文档：https://plain-sun-1ffe.hunshcn429.workers.dev
 
 ## 来源
 
